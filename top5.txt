@@ -1,8 +1,0 @@
-SelectedServers top five — updated 2026-12-09T10:41:37+00:00
-Ping-tested: 50; fresh speed-tested: 1
-Score weights (percentile ranks): download 0.5, upload 0.3, ping 0.2
-An incumbent is replaced only if dead or beaten by a challenger by more than 0.10 score.
-Speed probes: 1048576 bytes download + 1048576 bytes upload per finalist
-
-1. score=1.000 | ping=660.8 ms | download=6.79 Mbps | upload=5.00 Mbps
-vless://656823aa-f266-4698-b462-1c7d68076d14@18.173.205.64:443?path=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d2xs59pu74epaq.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2xs59pu74epaq.cloudfront.net
