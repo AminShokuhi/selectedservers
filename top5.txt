@@ -1,4 +1,4 @@
-SelectedServers top five — updated 2026-12-09T10:11:11+00:00
+SelectedServers top five — updated 2026-12-09T10:11:42+00:00
 Ping-tested: 15; speed-tested: 0
 Score weights (percentile ranks): download 0.5, upload 0.3, ping 0.2
 Speed probes: 1048576 bytes download + 1048576 bytes upload per finalist
