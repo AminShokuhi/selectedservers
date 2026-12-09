@@ -1,5 +1,1 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0%3D@34.241.13.130:443
-vless://55305f25-4a1b-4330-ad4c-f65a65bb7e25@germany2.o-o-o-o-o.ir:47499?mode=auto&path=%2F&security=tls&encryption=none&host=germany2.o-o-o-o-o.ir&fp=chrome&type=xhttp&sni=germany2.o-o-o-o-o.ir
-vless://55305f25-4a1b-4330-ad4c-f65a65bb7e25@germany2.o-o-o-o-o.ir:47499?encryption=none&security=tls&type=xhttp&headerType=none&path=%2F&host=germany2.o-o-o-o-o.ir&mode=auto&sni=germany2.o-o-o-o-o.ir&fp=chrome
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0%3D@34.253.222.125:443
