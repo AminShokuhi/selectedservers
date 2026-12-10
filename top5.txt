@@ -1,2 +1,1 @@
 vless://01af98a1-d636-45ef-91f7-379392b89d82@ser4.plasmoon.ir:2070?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=tun2.plasmoon.ir
-vless://4dabfe50-f825-46ed-9bdd-04d72cd5e1dc@sinavm6.soft10.ir:8443?path=%2FSiNAVM-SiNAVM&security=tls&alpn=h2%2Chttp%2F1.1%2Ch3&encryption=none&insecure=0&host=sinavm6.soft10.ir&fp=chrome&type=ws&allowInsecure=0&sni=sinavm6.soft10.ir
