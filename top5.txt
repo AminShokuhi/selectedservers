@@ -1,1 +1,5 @@
-vless://e22e58e8-6834-4d09-896f-b49e0099062c@DEONE.zqpm.ir:22421?encryption=none&security=reality&type=tcp&headerType=none&sni=yahoo.com&fp=chrome&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&sid=2efbb0033df59520
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.241.13.130:443
+vless://b1704bbb-554d-49bc-94c0-79dc786cd817@144.31.174.8:2083?path=%2Fvless-ws%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=onecloudstream.com
+vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@103.17.203.116:443?security=reality&encryption=none&pbk=qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl02.stillgrid.net&sid=54e6b22bb76580ce
+vless://deb702c8-f697-4795-941e-88de2beb01a1@zirak.rojtan.org:2083?sni=jin2.rojtan.org&encryption=none&security=tls&type=ws&insecure=0&host=jin2.rojtan.org&path=%2Fava%3Djin2%262083&allowInsecure=0&fp=chrome
+vless://deb702c8-f697-4795-941e-88de2beb01a1@zirak.rojtan.org:8443?insecure=0&fp=chrome&path=%2Fava%3Djin1%268443&sni=jin1.rojtan.org&encryption=none&allowInsecure=0&host=jin1.rojtan.org&type=ws&security=tls
