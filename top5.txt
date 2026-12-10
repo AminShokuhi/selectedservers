@@ -1,3 +1,5 @@
+vless://e22e58e8-6834-4d09-896f-b49e0099062c@DEONE.zqpm.ir:22421?encryption=none&security=reality&type=tcp&headerType=none&sni=yahoo.com&fp=chrome&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&sid=2efbb0033df59520
 vless://06285b43-b428-4512-9e49-715154406d4a@82.22.41.62:443?security=reality&encryption=none&pbk=HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usher.ttvnw.net&sid=db6c5ea1b87e1f59
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080
 vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@pl02.stillgrid.net:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=pl02.stillgrid.net&pbk=qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo&sid=54e6b22bb76580ce&fp=firefox
-vless://ef05d108-108d-42af-a6e4-95fa1f24fbf1@DEONE.zqpm.ir:22421?encryption=none&security=reality&type=tcp&headerType=none&sni=yahoo.com&fp=chrome&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&sid=2efbb0033df59520
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0%3D@34.241.13.130:443
