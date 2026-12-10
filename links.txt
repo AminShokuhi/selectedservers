@@ -1,3 +1,5 @@
+vmess://eyJhZGQiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwiaWQiOiIxMTAwYjYzMi1kODJmLTQ0MjctYWU2Yi02MDhjYmViNDhkNDYiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MiLCJwb3J0IjoiODA4MCIsInBzIjoiW/Cfh6nwn4eqXXQubWUvQ29uZmlnc0h1YiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.215:19999
 vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=%2FBetForward&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir
 vless://656823aa-f266-4698-b462-1c7d68076d14@18.173.205.64:443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&host=d2xs59pu74epaq.cloudfront.net&fp=chrome&type=ws&sni=d2xs59pu74epaq.cloudfront.net
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@84.75.64.35:25497?encryption=none&flow=xtls-rprx-vision&fp=&pbk=M3cW3uVtrRj74OwV9utDH4GtkPOFYTplPZvON6zTlno&security=reality&sid=cf26ac9caceaca85&sni=api-netherlands.peregrine-sub.net&type=tcp
@@ -46,5 +48,3 @@ vless://c0f7f860-56ed-41c1-b40c-97eb2aad7856@5.8.93.203:443?encryption=none&type
 vless://06285b43-b428-4512-9e49-715154406d4a@87.76.164.4:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE&sid=f88163fb9c4da491&sni=lv-outgress.cdn.msemse.ru&encryption=none&type=tcp
 vless://c0f7f860-56ed-41c1-b40c-97eb2aad7856@
 vless://a5b7a59c-d4cd-4a07-a984-cf5c966e33c9@143.246.138.130:443?path=/oauth2/authorize/device&security=none&encryption=mlkem768x25519plus.native.0rtt.kKKVXVB1AvqXqC4a1-E9KsqZJ2b1ljashcj1MCmXzWo&host=biccp.tmzlab.net&type=ws
-vless://c0f7f860-56ed-41c1-b40c-97eb2aad7856@87.120.106.147:443?encryption=none&type=xhttp&path=%2F&host=worldoftanks.com&mode=auto&security=reality&sni=worldoftanks.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@138.199.55.243:19999
