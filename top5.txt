@@ -1,2 +1,1 @@
 vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@1y1q6-de2.happy-cozy.com:443?security=reality&encryption=none&pbk=7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU&headerType=none&fp=firefox&type=tcp&sni=deepl.com&sid=0b13a6123f41
-trojan://A4sQa31D5CAaCPUwgRl81w@90.98.22.163:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=109hzdgypyx2.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com
