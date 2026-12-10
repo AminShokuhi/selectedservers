@@ -1,4 +1,5 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080
+vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?encryption=none&flow=xtls-rprx-vision&security=tls&sni=direct.tkteam-shop.com&type=tcp&headerType=none
+vless://deb702c8-f697-4795-941e-88de2beb01a1@zirak.rojtan.org:2083?sni=jin2.rojtan.org&encryption=none&security=tls&type=ws&insecure=0&host=jin2.rojtan.org&path=%2Fava%3Djin2%262083&allowInsecure=0&fp=chrome
 vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@103.17.203.116:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=pl02.stillgrid.net&fp=firefox&pbk=qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo&sid=54e6b22bb76580ce&type=tcp&headerType=none
 vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@103.17.203.116:443?security=reality&encryption=none&pbk=qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl02.stillgrid.net&sid=54e6b22bb76580ce
-vless://b1704bbb-554d-49bc-94c0-79dc786cd817@144.31.174.8:2083?path=%2Fvless-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=onecloudstream.com
-vless://deb702c8-f697-4795-941e-88de2beb01a1@zirak.rojtan.org:2083?sni=jin2.rojtan.org&encryption=none&security=tls&type=ws&insecure=0&host=jin2.rojtan.org&path=%2Fava%3Djin2%262083&allowInsecure=0&fp=chrome
