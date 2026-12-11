@@ -1,2 +1,2 @@
-ss://YWVzLTI1Ni1nY206eW1zM3U1N3RwZzB2bHE2bw%3D%3D@tun.sajjadat7.ir:1377
-vless://a7ef998d-0172-4926-916d-15cccaca11ab@icmp.balalayka-proxy.com:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=jNXe7N-_v4TM7e9yb53R2Mxibaz8NLTWLjAj8bdbzmY&security=reality&sid=09a8592794dd225c&sni=yk83plzd-fr16qn.se.vk-proxy.com&type=tcp
+vless://3d8554fe-5048-49cb-851c-b5f7074dd83b@132.243.242.246:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999
