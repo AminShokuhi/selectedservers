@@ -1,1 +1,1 @@
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206WW9POVdIUWdibEVZcTlZSFIyQUZhbWJLdDhBRGFkMFBJNUxjVVI3Sm5qOD06WnZFNnlPS1VTK0Yrek1lNTk4OU1ueDg0ZXQ2MVkzNzIzM3RYcU1xdFNtYz0=@64.188.98.2:8444?type=tcp
+vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?mode=gun&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=grpc&allowInsecure=0&sni=it.amplik.net
