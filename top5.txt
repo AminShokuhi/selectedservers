@@ -1,3 +1,1 @@
-vless://ff0e3201-aee0-4bde-8f9a-ec948e289ebe@94.158.245.25:8443?security=reality&encryption=none&pbk=G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=it.nvidia.com&sid=aace430d
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.196.125.99:443
-vless://fbc0876f-ab10-45e3-8206-b02cfd72bf35@reality.setiyagame.com:2082?security=reality&encryption=none&pbk=IkNmQ73tcqlpDTiNnLVsFAnBSymwm5t16Q5yCTq_yUU&headerType=none&fp=firefox&type=tcp&sni=fananbbq.com&sid=782b4bf63a491acb
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.77.41:443
