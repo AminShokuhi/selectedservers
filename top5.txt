@@ -1,1 +1,2 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMTRjOTgzNTMyN2E1N2U3ZWYyOGRhMTBhMjBlNWRlZQ@77.104.95.189:25706
+ss://YWVzLTI1Ni1nY206eW1zM3U1N3RwZzB2bHE2bw%3D%3D@tun.sajjadat7.ir:1377
+vless://a7ef998d-0172-4926-916d-15cccaca11ab@icmp.balalayka-proxy.com:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=jNXe7N-_v4TM7e9yb53R2Mxibaz8NLTWLjAj8bdbzmY&security=reality&sid=09a8592794dd225c&sni=yk83plzd-fr16qn.se.vk-proxy.com&type=tcp
