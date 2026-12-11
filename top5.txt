@@ -1,1 +1,2 @@
-vless://ae683a67-601f-47bb-b6a2-4ad8b27442c4@panel.jorvexo.ir:1152?security=reality&encryption=none&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=in.tradingview.com&sid=ead6bdba606219a2
+ss://YWVzLTI1Ni1nY206MjZ4am91Y240d3RsMGR3cg%3D%3D@tun.sajjadat7.ir:1377
+vless://a7bf2d2b-c266-4e3b-9b00-e5fd2ffb5cb3@viptun.mamadhpbot.ir:8080?path=%2Fsaymyname-al&security=none&encryption=none&host=al.VIP.tun&type=httpupgrade
