@@ -1,5 +1,1 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMTRjOTgzNTMyN2E1N2U3ZWYyOGRhMTBhMjBlNWRlZQ@77.104.95.189:25706
-vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?encryption=none&flow=xtls-rprx-vision&type=tcp&headerType=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&fp=firefox&sni=fi1.s812331.shop&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sid=e5853a24e1dcb789
-vless://26ae4c4a-b610-4743-8bc9-6a5c5fa9616a@80.47.11.117:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=mev.pixel-static.com&pbk=tZ4hTkNH78ptRt0lZQURE6Fxf4zT8Bln89Nu1c3gQRM&fp=firefox
-vless://4c4bf903-6049-4d37-b0e4-1addc0b5e5ff@194.116.236.75:443?security=reality&encryption=none&pbk=lTSYWfP9BqaOWEsH6rXo_eu8JM0ot2CHUOyv67KDshI&headerType=none&fp=chrome&spx=%2F99188f29ea39a71&type=tcp&sni=origin-www.amazon.com&sid=12af
-vless://a3d18bab-1760-4002-8d81-41cb3b9fa77a@199.195.254.136:27393?security=reality&encryption=none&pbk=QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=www.apple.com&sid=a827c5c49e9bcf48
