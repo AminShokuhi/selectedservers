@@ -1,2 +1,5 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMTRjOTgzNTMyN2E1N2U3ZWYyOGRhMTBhMjBlNWRlZQ@77.104.95.189:25706
+vless://26ae4c4a-b610-4743-8bc9-6a5c5fa9616a@80.47.11.117:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=mev.pixel-static.com&pbk=tZ4hTkNH78ptRt0lZQURE6Fxf4zT8Bln89Nu1c3gQRM&fp=firefox
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@13.40.132.25:443
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.1.129:443
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMTRjOTgzNTMyN2E1N2U3ZWYyOGRhMTBhMjBlNWRlZQ@77.104.95.189:25706
+vless://4c4bf903-6049-4d37-b0e4-1addc0b5e5ff@194.116.236.75:443?security=reality&encryption=none&pbk=lTSYWfP9BqaOWEsH6rXo_eu8JM0ot2CHUOyv67KDshI&headerType=none&fp=chrome&spx=%2F99188f29ea39a71&type=tcp&sni=origin-www.amazon.com&sid=12af
