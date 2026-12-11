@@ -1,2 +1,1 @@
-ss://YWVzLTI1Ni1nY206eW1zM3U1N3RwZzB2bHE2bw%3D%3D@tun.sajjadat7.ir:1377
 vless://ae683a67-601f-47bb-b6a2-4ad8b27442c4@panel.jorvexo.ir:1152?security=reality&encryption=none&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=in.tradingview.com&sid=ead6bdba606219a2
