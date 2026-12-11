@@ -1,1 +1,1 @@
-vless://7eade002-2405-43cd-8702-7c17e78ecbf7@194.238.57.185:443?security=reality&encryption=none&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4&fp=chrome&type=grpc&serviceName=grpc&sni=dl.google.com
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206WW9POVdIUWdibEVZcTlZSFIyQUZhbWJLdDhBRGFkMFBJNUxjVVI3Sm5qOD06WnZFNnlPS1VTK0Yrek1lNTk4OU1ueDg0ZXQ2MVkzNzIzM3RYcU1xdFNtYz0=@64.188.98.2:8444?type=tcp
