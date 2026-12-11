@@ -1,1 +1,2 @@
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.196.125.99:443
 vless://70af7e2a-d2c1-439f-af0e-4491b7ddc1e4@panel.jorvexo.ir:1152?security=reality&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&fp=chrome&sni=in.tradingview.com&sid=ead6bdba606219a2
