@@ -1,2 +1,2 @@
 ss://YWVzLTI1Ni1nY206MjZ4am91Y240d3RsMGR3cg%3D%3D@tun.sajjadat7.ir:1377
-vless://a7bf2d2b-c266-4e3b-9b00-e5fd2ffb5cb3@viptun.mamadhpbot.ir:8080?path=%2Fsaymyname-al&security=none&encryption=none&host=al.VIP.tun&type=httpupgrade
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.237.95.41:443
