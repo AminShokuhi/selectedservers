@@ -1,5 +1,4 @@
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0%3D@18.133.222.237:443
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.241.13.130:443
 vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@5.199.174.89:443?security=reality&sni=ufw.org&fp=firefox&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&sid=595704f74eb6&type=grpc&serviceName=UserService&mode=gun&encryption=none
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.118.45:2052?path=%2Frain1226&security=none&encryption=none&host=eu02.123450908.xyz&type=ws&sni=104.21.63.142
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.241.13.130:443
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWTFg1d2dmSVprUlJCV1VU@102.37.112.180:443
