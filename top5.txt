@@ -1,5 +1,1 @@
-vless://04f882bd-a1d2-bf15-7423-8f04f4599857@CLAUD.VEXAVA.IR:2052?path=%2F&security=none&encryption=none&host=momi.clinickazadi.ir&type=httpupgrade
 vless://6aae7880-ea7b-4265-ac0c-ec57d62712c8@panel.jorvexo.ir:1152?security=reality&encryption=none&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=in.tradingview.com&sid=ead6bdba606219a2
-vless://7eade002-2405-43cd-8702-7c17e78ecbf7@45.198.0.244:443?security=reality&encryption=none&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4&fp=chrome&type=grpc&serviceName=grpc&sni=dl.google.com
-vless://de5cba37-6808-4f66-ae1f-184d51af0ed6@static.134.247.222.5.clients.your-server.de:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.149.116.98.91.clients.your-server.de
-vless://86e70431-7b9a-4966-f4e1-1a1c0b799350@hit.iranroyalzhin.ir:43895?securityreality&encryption=none&pbk=QE556oiH4uU2QapMpdMf9efOnw0hLdXCQ2cFMekFi4&headerTypenone&fpchrome&spx=%2F&typetcp&snidl.google.com
