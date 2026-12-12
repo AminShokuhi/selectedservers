@@ -1,2 +1,2 @@
-vless://864d04fe-b664-431a-fdc4-455ded6c8938@46.203.233.70:15785?security=reality&encryption=none&pbk=mRKBERszJtP2vL6peLVkAsTrnRJdbRigzUjYvb-K534&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=dl.google.com
 vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@ntl.vmagnum.win:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=api.adhara.gripe&fp=firefox&alpn=h2
+vless://fd165a5e-66a3-4bd2-ae7d-8828e10212c0@taw.genik.lol:443?mode=gun&security=reality&encryption=none&pbk=1EJHH69i3KfzK64-4pWiHjuvv8vUoQZI0alZLHJliWE&fp=safari&type=grpc&serviceName=main&sni=cz.genik.lol&sid=1f9a8d8d1e9b4a23
