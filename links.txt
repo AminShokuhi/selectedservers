@@ -1,3 +1,7 @@
+vless://2b884bbc-5674-4360-a782-62189b5ec314@138.249.14.235:443?security=reality&encryption=none&pbk=VJW18faTJ9MNU_LWHziWlo-BTrevTZ9xxtaif553CRo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=by.global-cdn.org&sid=7a3f9e2b1c8d4f6a&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+vless://dd552aba-f85d-4605-b628-fcc226afe179@144.31.172.220:11443?security=reality&encryption=none&pbk=ifZk88fwSuaM-5NYcS2wXeJ3Ieojkj-T0zcuFT7PBkU&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=141.0.187.27&sid=cafbe8d6d681140d&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIvP1RlbGVncmFtLS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVUIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJb8J+HuvCfh7hddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6Ijg0LjE3LjQxLjIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+vless://508fb976-ba25-4ca0-8f10-2ec4a1131faa@94.184.37.243:18402?encryption=none&security=tls&type=tcp&headerType=none&sni=access.dastanacloud.ir&fp=chrome&alpn=http/1.1
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=qq&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1&type=tcp&headerType=none
 vless://e11109cb-f850-480a-9ed8-9deb4d0ecc4e@185.229.207.88:30446?encryption=none&flow=xtls-rprx-vision&fp=&pbk=9wO-CaxRpzbgEJmiIqFLMjAM_e5FgDG1COxg3wjNQzc&security=reality&sid=4e03e98ee4fcb9d1&sni=cover.eurocast.work&type=tcp
 vless://814bd064-544d-4255-a070-5705c03f6da9@67.220.73.204:16016?encryption=none&flow=xtls-rprx-vision&fp=&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&security=reality&sid=48050fab&sni=www.apple.com&type=tcp
@@ -44,10 +48,6 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555
 vless://753c69a3-c2c5-42fc-b212-d65be44eff11@clash.zehh.de5.net:443?security=reality&encryption=none&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=c5265be9bcd5c30c
 vless://f0183299-4f0f-4c21-958b-90bff30cbf42@login.arakphone.ir:52108?security=reality&encryption=mlkem768x25519plus.native.0rtt.m43thfjLmoAtpQYhuTqORTrN2hKV2_5wbO8joK0dkTI&pbk=wN0rhCZIOhK--scag8LhnrEk5eDgEUQWat61ZtFcsj0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=farsroid.ir&sid=acf5cad48d9735b1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@198.244.202.215:19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999
-ss://M2QzYjE1OWQtZTMxMy00YjRmLWIyNDgtOTliZjEwNjQxNzVhOg==@zula.ir:80
-ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445
 vless://9cdf5010-1b94-4f21-8aff-62fb88a50537@45.135.194.154:443?path=%2Fconnect-main&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=45.135.194.154&type=ws&allowInsecure=0&sni=45.135.194.154
 vless://4cee6452-fc52-4fbb-b45a-b44831dbba3a@91.107.181.45:47936?security=&encryption=mlkem768x25519plus.native.0rtt.MVGeBQnnWrFUL83Oc5z551B4O1qMRrA0VO09WrnegD0&headerType=none&type=tcp
 vless://d4a2cd69-f8e1-4f93-8af3-f57746ebe468@frq1.sublinkplas.ir:12190?security=reality&encryption=none&pbk=33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM&headerType=none&fp=firefox&type=tcp&sni=delivery.mp.microsoft.com&sid=8101b9ba16eb77c7
