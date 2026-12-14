@@ -1,2 +1,1 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.71.77.186:443
 vless://c6156d91-378b-4408-b5b3-2dae7befd6bd@185.252.148.172.nip.io:2053?encryption=none&security=reality&sni=www.microsoft.com&fp=chrome&pbk=M-b_Ogn4yYu72L-pyHTG6FsPECzUfpBhIsSUYcLU8A4&sid=8c269e00&spx=%2F74d742e1e8f02fc&type=tcp&headerType=none
