@@ -1,3 +1,2 @@
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@63.34.20.109:443
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA@tr.subscriptionservice.ir:2089
-vless://8a0f9977-65ae-470b-abce-91c803a7f4ca@185.53.143.115:24491?security=reality&encryption=none&pbk=rSwagWdAlSt5E-bgKuHkQRJjHNSDPN8LUfCs3W4zEDs&headerType=none&fp=chrome&spx=%2Fa2903489ae05c0a&type=tcp&sni=www.google.com&sid=6fdd178d020ac8a1
