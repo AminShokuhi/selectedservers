@@ -1,4 +1,2 @@
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@63.34.20.109:443
-vless://745ea82b-6b0b-4e43-9647-1e395cfe7b52@43.165.5.26:8443?security=reality&encryption=none&pbk=PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=3a6b5256
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA@tr.subscriptionservice.ir:2089
-vless://72eab1a7-3794-4838-9cfe-07a668130aff@104.252.89.127:2056?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=riQnotih7zGoM2Kqjv15e9_V2mLEEF-2QU00ntIwKSI&security=reality&sid=0a4491331ccaad3f&sni=ai.android&spx=%2F306ce0a83e33535&support-x25519mlkem768=true&type=tcp
