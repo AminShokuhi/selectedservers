@@ -1,1 +1,2 @@
-vless://7457efa3-9614-702d-db13-61197cf7abb7@api.mu.pishima.ir:3389?security=reality&encryption=none&pbk=ZrdPHtBvi7yMRj17SohKaGQEXuDptmCJWCi8gk5HlD8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.tno.nl&sid=35938c4e546cd459
+vless://f8dd125d-c77c-5218-d77a-5a8e3309ac8d@forward.generalireon.com:8080?security=reality&encryption=none&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=soft98.ir&sid=9aedd2b94769
+vless://f8dd125d-c77c-5218-d77a-5a8e3309ac8d@o35h.tuzqen.ir:8080?security=reality&encryption=none&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=wordpress.org&sid=9aedd2b94769
