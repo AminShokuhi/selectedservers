@@ -1,4 +1,2 @@
+vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@135.126.88.32:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lumetri.embercascade.org
 vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443?path=%2F&security=tls&encryption=none&insecure=0&host=nam.node-37.ir&fp=chrome&type=ws&allowInsecure=0&sni=nam.node-37.ir
-vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@144.31.225.104:8443?flow=xtls-rprx-vision&security=tls&sni=edge.yoopiyo.ru
-vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@2.27.61.208:443?flow=xtls-rprx-vision&security=reality&sni=tundrela.embercascade.org&fp=firefox&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&encryption=none&type=tcp
-vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@144.31.225.104:443?flow=xtls-rprx-vision&security=reality&sni=edge.yoopiyo.ru&fp=firefox&pbk=OlCNRdxLE7v4FAARZv0-CwXh9U3AsRafGMLhoi71VGs&sid=4d11b83bb3aef527
