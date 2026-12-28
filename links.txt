@@ -1,3 +1,9 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080
+ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ%3D%3D@82.38.31.189:8080
+vless://8e8aed49-cd8c-4673-9673-28f274a1f861@144.225.240.88:443?security=reality&encryption=none&pbk=eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usa.bunakov.site&sid=a1b2c3d4e5f6
+vmess://eyJhZGQiOiIxMDcuMTc1Ljc2LjIxNSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiZG93bi1jZG4uZGluZ3RhbGsuY29tIiwiaWQiOiIyOWE3MmVhYy1hNGQxLTQ1MjYtOGZhMC1kM2VjYzRlMzhiNDQiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiL1FRcXVuLTczNzgwNTQ0MyIsInBvcnQiOiIxMjg4IiwicHMiOiJb8J+HuvCfh7hddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJodHRwIiwidiI6IjIifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.128.184.79:19999?type=tcp
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.64.138.199:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.156:19999
 vless://4be71a5d-e218-4eff-9c03-314744957519@206.1.98.213:443?flow=xtls-rprx-vision&security=reality&sni=tr01.importmsk.org&fp=firefox&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&encryption=none&type=tcp
@@ -42,12 +48,6 @@ vless://a9a5e2fc-b88f-4c95-95d0-3a155573eefd@91.98.25.82:40806?security=reality&
 vless://9096a877-9676-4923-a4f9-e0e62bb3ccd2@31.76.104.235:11443?security=reality&encryption=none&pbk=v7mTeSeI2Wn2fz55BIikwcXvasry1oq_BC_bsf6OSSw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=104.165.205.10&sid=76a8cdb9262db20a
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuU3dSYnBxaEtxMXlWcXBxSlBrbld4eDJETXY3cFB3RQ==@zone-2.xvoidx.com:8443
 vless://17f26b99-7ad7-4214-aed5-0ac8b8314541@zone-2.xvoidx.com:45020?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=google.com&fp=chrome&pbk=1LUbhkaTxh-haxUuq6O4trXgLzWH4j7LMgXVJXbk8Wo&sid=11fdf70fab58e05d
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.65:19999
-vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi
-vless://de84ebc1-b565-4036-8bdd-5e6e3612a516@191.217.244.98:443?security=reality&encryption=none&pbk=x56un-2RMDIwXT8_D2qiMCyV-IZ7s-nFAf7sinOL2ko&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=m.lyard.ru&sid=49ba45948553221f
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.106:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080
-vless://5cddd303-5908-4838-b90f-edc5044ff969@179.253.160.51:8443?security=reality&encryption=none&pbk=ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=nl20.zelviroi.org&sid=d81829213f791f06
 vmess://eyJhZGQiOiI2Mi42MC4xNDYuODMiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6IjJlNTYxZjg1LWIwYmYtNGEzMS04OTg4LTg2ZmFiZmVmMTNmNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiNTA1MCIsInBzIjoiQG1lbGlwcm94eSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 vless://12987712-d3ff-45ec-add7-8dca1bb0da6a@vip.zetru.nl:443?encryption=none&fp=chrome&pbk=e34kFLeA5FSqCrQlkMZbNpmstAeEfVHFkm_rktERrEs&security=reality&sid=25e80c155e63d3&sni=www.cloudflare.com&spx=%2F0bb5f3765fd8e6f&support-x25519mlkem768=true&type=tcp
 vless://12987712-d3ff-45ec-add7-8dca1bb0da6a@vip.zetru.nl:8443?alpn=h2%2Chttp%2F1.1%2Ch3&encryption=mlkem768x25519plus.native.0rtt.B2QJmZNRgK9sIPvtfXz8EKpVWPaW-VCWshmOODPDwEA&fp=chrome&security=tls&sni=vip.zetru.nl&type=tcp
@@ -127,6 +127,7 @@ vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@93.123.101.172:443?security=reality
 vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@135.126.88.32:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lumetri.embercascade.org
 vless://3617be38-4e8f-4f46-bbc1-4e262c562653@196.240.5.36:443?mode=stream-one&path=%2Ffi&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=3617be38.ferrin.uk
 vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@135.126.88.77:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=zandora.embercascade.org
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn
@@ -159,7 +160,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.182:8
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.201:8080
