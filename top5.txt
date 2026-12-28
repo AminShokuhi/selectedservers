@@ -1,5 +1,2 @@
-vless://f2493dae-f175-4f78-8fcb-17b11f0c5113@135.126.21.111:443?encryption=none&security=reality&sni=ger02.deflink.net&fp=firefox&pbk=DGQl3M7_WbAo-fZh5S9PxPwnc2qTz9O0To2PTX0WRlw&sid=7313dd580ee6969c&type=grpc&authority=&serviceName=grpc-tunnel&mode=multi
-vless://0cf8da21-1295-4dfd-ac74-e0df4f0599a8@95.128.157.216:443?flow=xtls-rprx-vision&security=reality&sni=de.turnplus.shop&fp=firefox&pbk=51KNqe6rJZLpnTujji8FTg9zddwds4VtSVFOy4LP5zM
-vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443?path=%2F&security=tls&encryption=none&insecure=0&host=nam.node-37.ir&fp=chrome&type=ws&allowInsecure=0&sni=nam.node-37.ir
-vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@144.31.225.104:443?flow=xtls-rprx-vision&security=reality&sni=edge.yoopiyo.ru&fp=firefox&pbk=OlCNRdxLE7v4FAARZv0-CwXh9U3AsRafGMLhoi71VGs&sid=4d11b83bb3aef527
-vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@144.31.225.104:8443?flow=xtls-rprx-vision&security=tls&sni=edge.yoopiyo.ru
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuU3dSYnBxaEtxMXlWcXBxSlBrbld4eDJETXY3cFB3RQ==@zone-2.xvoidx.com:8443
+vless://17f26b99-7ad7-4214-aed5-0ac8b8314541@zone-2.xvoidx.com:45020?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=google.com&fp=chrome&pbk=1LUbhkaTxh-haxUuq6O4trXgLzWH4j7LMgXVJXbk8Wo&sid=11fdf70fab58e05d
