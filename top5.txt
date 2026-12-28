@@ -1,4 +1,4 @@
 vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@135.126.88.77:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=zandora.embercascade.org
-vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@135.126.88.32:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lumetri.embercascade.org
 vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@135.126.88.33:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=vexora.embercascade.org
 vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443?path=%2F&security=tls&encryption=none&insecure=0&host=nam.node-37.ir&fp=chrome&type=ws&allowInsecure=0&sni=nam.node-37.ir
+vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@135.126.88.32:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lumetri.embercascade.org
