@@ -1,4 +1,2 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6SlQySS9laFlUalNkeXV5NkZDWWVvR1N0WUNMbTlucFRRaGdUWm5wT3FSdz0@108.130.116.227:443
 vless://0cf8da21-1295-4dfd-ac74-e0df4f0599a8@95.128.157.216:443?flow=xtls-rprx-vision&security=reality&sni=de.turnplus.shop&fp=firefox&pbk=51KNqe6rJZLpnTujji8FTg9zddwds4VtSVFOy4LP5zM
 vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443?path=%2F&security=tls&encryption=none&insecure=0&host=nam.node-37.ir&fp=chrome&type=ws&allowInsecure=0&sni=nam.node-37.ir
-vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@144.31.225.104:443?flow=xtls-rprx-vision&security=reality&sni=edge.yoopiyo.ru&fp=firefox&pbk=OlCNRdxLE7v4FAARZv0-CwXh9U3AsRafGMLhoi71VGs&sid=4d11b83bb3aef527
