@@ -1,3 +1,5 @@
+vless://9ca7c028-2fe7-456e-bb13-e7043bdf299e@zibanabz.jonsonvip.ir:3939?security=reality&encryption=none&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ai.android&sid=d9a2600fdecd7be2
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999
 vmess://eyJhZGQiOiJtdWx0aS12bWVzcy50ay1wYW5zaG9wLnh5eiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJhMDlmZGMwNS02YjMyLTQxMjItYWQ3MS1iM2RhNjg0YWE4YmEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjIwMTYiLCJwcyI6Ilvwn4eu8J+Ht110Lm1lL0NvbmZpZ3NIdWIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 vless://6cbadc4f-d05b-46d1-b5a2-8a2ccb4240f9@ip-f2.bntabriz.ir:443?encryption=none&security=tls&type=xhttp&headerType=none&path=%2Fyalda&host=elijah.global.ssl.fastly.net&mode=packet-up&sni=www.office.net&fp=chrome&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&pinSHA256=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&alpn=h2
 vmess://eyJhZGQiOiIyMTYuMTA2LjE3Ni4xMDMiLCJhaWQiOiIwIiwiZnAiOiJmaXJlZm94IiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJb8J+HuvCfh7hddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
@@ -46,8 +48,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8
 vless://8e8aed49-cd8c-4673-9673-28f274a1f861@144.225.240.88:443?security=reality&encryption=none&pbk=eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usa.bunakov.site&sid=a1b2c3d4e5f6
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpaVGNnY3NrckgtZl9kQWRUZGh3WGI1S2RDcFZaTUpueg%3D%3D@145.239.69.111:20316
 vless://34f0d04c-aa0b-4b80-9b85-2bbdd54e2845@145.239.69.111:20316?path=%2Fmb-vless&security=none&encryption=none&type=ws
-vless://2832d94b-d27d-4636-be41-e2a7876cda83@145.239.69.111:20316?path=%2Fmb-vless&security=none&encryption=none&type=ws
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiOTF2eTBlOTFtNzFpN3Aw@nl-ams04.altare.global:26612
 vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@81.2.237.88:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com
 vmess://eyJ2IjoiMiIsInBzIjoiQG1lbGlwcm94eXkiLCJhZGQiOiI2Ni4xNjMuMTIzLjEyMyIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
 vless://a7eb55b9-4309-4c82-a50b-913ea60afa58@api.ferrin.uk:443?mode=stream-one&path=%2Fuk&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=a7eb55b9.ferrin.uk
