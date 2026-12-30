@@ -1,1 +1,1 @@
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206STlTSVNrdW9RRUxXWC9NM2pYbUoyNWpGWlZmZnZPYmp6YVBSYUt6SlFZND06MWFXRE45RFFvVkdOdHY0cmk1M0duQ1RudDJPYWM5TzZWSW04Z3krK0pMQT0@107.181.134.76:1010
+vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?security=tls&encryption=none&insecure=0&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=v5p.sabermusic.ir
