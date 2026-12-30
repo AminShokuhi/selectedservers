@@ -1,3 +1,4 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0Q1BxNHctWHNKMkFRLXJMQjFuOFNoMjBtNlp3QXlGYg@185.252.151.140:64197
 vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=aws23-5f99.ir-learn.com&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&sni=aws23-5f99.ir-learn.com&type=ws
 vless://9aa0bb8a-f24d-4643-b503-eaf08723ac79@153.52.92.229:36574?security=reality&encryption=none&pbk=-oAT0auURwFSR3EpeBGxX45B1LpMiwjncFzPxzymVj0&headerType=none&fp=firefox&type=tcp&sni=play.google.com&sid=ee67d8
 vless://811ae93a-19c4-44f6-8f1f-4d9206da9640@xray2-direct-mci1-fs-ce.freesocks.work:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&security=reality&sni=dl.google.com&type=tcp
@@ -47,7 +48,6 @@ vless://06f8e342-d637-490e-9cb4-f47e2a53563e@104.17.148.22:8443?path=%2F&securit
 vless://adfbb4be-575a-4bd9-b245-d5861c722052@162.159.147.77:443?path=%2Fasonet&security=tls&encryption=none&insecure=0&host=ai.filibo.info&fp=chrome&type=ws&allowInsecure=0&sni=ai.filibo.info
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.35:19999
 vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?security=tls&encryption=none&insecure=0&host=%2F&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=v5p.sabermusic.ir
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@134.195.199.25:19999
 vless://fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87@193.160.140.99:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ozon.ru
 vmess://eyJhZGQiOiIzMS43Ni4xMS44MyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI2MzJjZmE2OS1hZTAwLTQ5ZDEtODFlMC01NTQ5NzlkMWU5ZmEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjIyMzY2IiwicHMiOiJAbWVsaXByb3h5eSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 vless://8a1f8853-9a71-4ef2-a64c-4f0a94c2e14b@45.151.71.164:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=abuse.ozon.ru
