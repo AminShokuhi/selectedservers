@@ -1,3 +1,2 @@
-vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?encryption=none&security=tls&sni=v5p.sabermusic.ir&fp=chrome&type=tcp&headerType=none&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=v5p.sabermusic.ir
-vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=v5p.sabermusic.ir
+vless://a9d5af77-bf34-474f-be94-cf0b8d381796@amf-3.amshap.info:8057?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=amf-1.amshap.info
+vless://c19792e9-66de-4b5b-90ba-4fc939e70e5d@81.12.34.37:4064?security=reality&encryption=none&pbk=cpl6BMRNLpFY6SsdOMPGasfzSYQpxx2gS-4R5zqmIjM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=628c94eb
