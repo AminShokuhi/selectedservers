@@ -1,3 +1,4 @@
+ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118
 vless://4d315835-150b-487f-af54-b17bf9d13eea@64.176.171.17:443?security=reality&encryption=none&pbk=rMw-paC-6_MtAsw_bRoTGQ92SoIpVij8nu4rylJ_rwo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.tau.ac.il&sid=af56ef3502da0b97&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555?
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555?
@@ -47,7 +48,6 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.245:443?security=tls&insec
 ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003
 vless://42d1908d-4f71-432c-a5c6-8642c4ce32b1@cdn-waw.edgeptr.org:2052?path=/&security=none&encryption=none&type=ws
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555?
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.13:443?security=tls&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=blog.unlockyourfuturefindyourperfectcareer.com
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.128.141.208:19999
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.196.71:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5
 vless://37d5517c-c793-4d5b-a0d4-52b7f0fc3d56@pnldir.connectads.ir:2054?security=reality&encryption=none&pbk=urYWV1N_c9XDL_B6Ji2sGJcDsOtBlTR_gsIlL5DYYVE&headerType=none&type=tcp&sni=www.microsoft.com&sid=c3d4e5f6
