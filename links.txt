@@ -1,3 +1,5 @@
+ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@67.220.67.58:19999
+vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@d-df.ok-habits.xyz:443?security=reality&encryption=none&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&headerType=&fp=chrome&type=tcp&sni=nvidia.com&sid=db04ce8bdb8900f1
 vless://e4720064-adfd-4edd-8de3-cfe1d1cc20d1@wh.tazvek.ir:3535?path=%2F&security=tls&encryption=none&insecure=0&host=whale.tazvek.ir&fp=chrome&type=ws&allowInsecure=0&sni=whale.tazvek.ir
 vless://198a8af7-db54-4b66-a6ab-634db84893c4@dl7.cacatoo.ir:443?encryption=none&security=tls&type=tcp&headerType=none&sni=dl7.cacatoo.ir&fp=firefox
 vmess://eyJhZGQiOiI1LjE2MC4xNDQuMTI4IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImMzMDc3NjY4LTY5OWItNDBhZC05M2RmLWI2YzU1ZjdhOTdjYiIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJb8J+HrvCfh7dddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
@@ -46,8 +48,6 @@ vless://198a8af7-db54-4b66-a6ab-634db84893c4@INFO:1313?encryption=none&security=
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.177.109.37:19999
 vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiW/Cfh7rwn4e4XXQubWUvQ29uZmlnc0h1YiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 vless://aaa103d9-2957-4428-aaac-47fa2917c3d5@xray2-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com
-vmess://eyJhZGQiOiIxNTcuMjU0LjI1MS4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJb8J+HuvCfh7hddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-vless://05618594-885a-4c9d-91f2-39e3c59a597d@23.238.36.72:443?security=reality&encryption=none&pbk=bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=6b15fd7d569bef61
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.31.150:5555
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555
