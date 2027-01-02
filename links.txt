@@ -1,3 +1,6 @@
+vless://a5950ecb-e61a-49c7-9d30-d9cbd8af1164@fn.emergency-service.org:443?path=%2F&security=tls&encryption=none&insecure=0&host=fn.emergency-service.org&fp=chrome&type=ws&allowInsecure=0&sni=fn.emergency-service.org
+vless://59b4e399-a93c-4188-a0e7-befcea793705@single-de.emergency-service.org:443?path=%2F&security=tls&encryption=none&insecure=0&host=single-de.emergency-service.org&fp=chrome&type=ws&allowInsecure=0&sni=single-de.emergency-service.org
+vless://2cbc729d-88c9-4325-b16b-c7f19970d248@tun7.velnorasrerae.ir:2015?security=reality&encryption=none&pbk=2ZDcHYGfa4K8_EcUWbAJHAPp7KjMUKjAMkCKSuJaxGE&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=2d530eb0927d527d
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080
 vmess://eyJhZGQiOiIzaC1rYXpha2hzdGFuMS4wOXZwbi5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImNwIjoiIiwiY3MiOiIiLCJkaWFsTW9kZSI6IiIsImVzciI6IiIsImZwIjoiIiwiaG9zdCI6IjNoLWthemFraHN0YW4xLjA5dnBuLmNvbSIsImlkIjoiNTY3ZjRiZTUtMTJhYi00MmUxLWI4ZDktZGI2ZmQxZmRkMzFjIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLyIsInBjcyI6IiIsInBvcnQiOiI4MCIsInBzIjoiW/Cfh7Dwn4e/XXQubWUvQ29uZmlnc0h1YiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHV0IjoiIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHYWd2VDRIam5TcmJGSFVLMCszU1lGeFh0UmJMZ1JNRk5kSEhMb0haVmpNPQ@aaa.fusetea.ir:40629?type=tcp
@@ -45,9 +48,6 @@ vless://ad1799da-d4c2-5ce5-4f16-f9c199dcd03b@tunasp.cksurge.ir:14009?security=tl
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.134:19999
 vless://de741282-9a29-411a-b1c5-8b7b169262cc@rd4.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=9ed2fa
 vless://ad1799da-d4c2-5ce5-4f16-f9c199dcd03b@tunasp.cksurge.ir:14009?vcn=Telegram.cos&pcs=9DACD9652ADC8120E09A0FF0788D10498BCFC64EA811D731555F634E0E9F8662&security=tls&alpn=h2%2Chttp%2F1.1%2Ch3&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=ultra.starzio.ir
-vmess://eyJhZGQiOiI4NS45Ljk4LjEwNSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiZ2VybWFueWlyYW4ubWFyemFiYXJ2YW5hLmNvbSIsImlkIjoiMTk4YzUxMjctZDM2Ny0zMzZhLTc0NWEtNzQwNWI3YjQ4YWZkIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBjcyI6IiIsInBvcnQiOiI0NDU1IiwicHMiOiJb8J+HrvCfh7dddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn
-vless://9b2e4d11-5c3a-4f88-a201-7e6d4b3c9f55@188.114.97.7:443?encryption=none&security=tls&sni=assessments-commissioner-romantic-governor.trycloudflare.com&fp=chrome&alpn=http%2F1.1&type=ws&host=assessments-commissioner-romantic-governor.trycloudflare.com&path=/%40SafeV2ray/%40SafeV2ray/%40SafeV2ray
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.31.150:5555
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555
