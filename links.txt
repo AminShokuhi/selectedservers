@@ -1,7 +1,16 @@
-vless://aaa103d9-2957-4428-aaac-47fa2917c3d5@xray2-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com
+vless://915482c6-a152-4511-868e-262ceca53cf2@arv4.parhamm1.ir:27838?path=%2Fmull-ch%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=arv4.parhamm1.ir&fp=chrome&type=ws&allowInsecure=0&sni=arv4.parhamm1.ir
+vless://915482c6-a152-4511-868e-262ceca53cf2@zir.parhamm1.ir:27838?path=%2Fmull-ca%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=zir.parhamm1.ir&fp=chrome&type=ws&allowInsecure=0&sni=zir.parhamm1.ir
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.230.6:443?encryption=none&security=reality&sni=0592efg.us8.h1clayd.click&fp=edge&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk&sid=bd8f712209a9c283&type=grpc&serviceName=99f2107b03f8&mode=gun
-vmess://eyJhZGQiOiIxNTcuMjU0LjI1MS4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJb8J+HuvCfh7hddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiAibWxvYzF4MS5yb290bmFtMy5jb20iLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAic3BlZWQuY2xvdWRmbGFyZS5jb20iLCAiaWQiOiAiMmQ1Yjc4MDQtNjE1NC00MmNmLWJiNjgtZTI4YjhlODUyMzZkIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicGNzIjogIiIsICJwb3J0IjogIjQ4Mzc5IiwgInBzIjogW/Cfj4FddC5tZS9Db25maWdzSHViIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIm5vbmUiLCAidHlwZSI6ICJodHRwIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0=
+vmess://eyJhZGQiOiAiMTU3LjI1NC4yNTEuMTciLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIxMjcwIiwgInBzIjogW/Cfj4FddC5tZS9Db25maWdzSHViIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==
 vless://49522264-23cf-4e32-9e34-c5c8bb4eb509@185.143.234.235:80?security=none&encryption=none&host=vixon.portab.org&type=ws
+vless://1d5d272f-50ce-44b9-d3e4-95fc00000000@185.135.47.110:443?path=%2Fsync&security=tls&dialMode=Decoy222.auto.chatgpt.com&alpn=http%2F1.1&encryption=none&insecure=0&host=nahan-jypqzn.amirparsa13861.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=nahan-jypqzn.amirparsa13861.workers.dev
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpaR0RMcVpxNzM5TVJneW5L@fkozh.pesarkhan.de:64250
+vless://198a8af7-db54-4b66-a6ab-634db84893c4@INFO:1313?encryption=none&security=none&type=grpc&headerType=none&serviceName=vless&mode=gun
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.177.109.37:19999
+vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiW/Cfh7rwn4e4XXQubWUvQ29uZmlnc0h1YiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+vless://aaa103d9-2957-4428-aaac-47fa2917c3d5@xray2-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com
+vmess://eyJhZGQiOiIxNTcuMjU0LjI1MS4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJb8J+HuvCfh7hddC5tZS9Db25maWdzSHViIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://05618594-885a-4c9d-91f2-39e3c59a597d@23.238.36.72:443?security=reality&encryption=none&pbk=bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=6b15fd7d569bef61
 vless://969169d7-6b9d-4990-a559-0aa67e8a5adc@94.184.34.243:443?security=tls&type=xhttp&headerType=&path=&host=cdn.gapfilm.org&mode=auto&extra=%7B%22scMaxEachPostBytes%22%3A+1000000%2C+%22scMaxConcurrentPosts%22%3A+100%2C+%22scMinPostsIntervalMs%22%3A+30%2C+%22xPaddingBytes%22%3A+%22100-1000%22%2C+%22noGRPCHeader%22%3A+false%2C+%22noSSEHeader%22%3A+false%2C+%22xPaddingObfsMode%22%3A+false%7D&sni=cdn.gapfilm.org&fp=chrome&pcs=610792abc1380f3fe53381ed3ba0c1a6a71a893755106d729b9d80e5930ae8be&allowInsecure=1
 vless://969169d7-6b9d-4990-a559-0aa67e8a5adc@81.12.19.220:443?security=tls&type=xhttp&headerType=&path=&host=cdn.gapfilm.org&mode=auto&extra=%7B%22scMaxEachPostBytes%22%3A+1000000%2C+%22scMaxConcurrentPosts%22%3A+100%2C+%22scMinPostsIntervalMs%22%3A+30%2C+%22xPaddingBytes%22%3A+%22100-1000%22%2C+%22noGRPCHeader%22%3A+false%2C+%22noSSEHeader%22%3A+false%2C+%22xPaddingObfsMode%22%3A+false%7D&sni=cdn.gapfilm.org&fp=chrome&pcs=610792abc1380f3fe53381ed3ba0c1a6a71a893755106d729b9d80e5930ae8be&allowInsecure=1
@@ -13,7 +22,6 @@ vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@91.198.108.17:8447?security=reality
 vless://73f42640-7cc1-4018-9f62-fd50d3b6ac40@Llpvdhji.zorfel.ir:23058?encryption=mlkem768x25519plus.native.0rtt.J2F6E2Pffh3FltzLC6ou2NouSwnBKrioXkE81gAeezo&security=none&type=tcp&headerType=none
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.83.114.39:19999
 vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiW/Cfh7rwn4e4XXQubWUvQ29uZmlnc0h1YiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-vless://198a8af7-db54-4b66-a6ab-634db84893c4@INFO:1313?encryption=none&security=none&type=grpc&headerType=none&serviceName=vless&mode=gun
 vless://e221880c-0ada-4e89-a336-62c3b909f787@104.18.32.47:2096?mode=gun&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=1&fp=chrome&type=grpc&serviceName=iranprimer.usip.org.entekhab.ir.presstv.ir.alef.ir.yjc.ir.presstv.ir.en.mehrnews.com&allowInsecure=1&sni=Old-CaREg74s0ugV9a.CaRboNblAcKBMw.ir
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.48.39:19999
 vless://190ea96c-324a-4023-9168-89670409fb2f@153.51.190.216:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=ya.ru&pbk=VzbgaX_S9QIBPNzuwog5P8TGPaunhWM2b153jHLV20g&sid=c9af5dd70b69e722&fp=firefox
@@ -40,14 +48,6 @@ vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.90.69:6266?encryption=none&
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmYktnTnRlaFRVYnBZSFp4Nk40ZnpEUThub0lBRXErZ1JIZ1JpMlUzT0ZZPQ@aaa.fusetea.ir:40629
 vless://238aaab9-46cd-4b07-bc91-c006275dcb1c@144.31.179.104:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk&security=reality&sid=a010989006a71b7d&sni=api.orechkin.store&type=tcp
 vless://36b84896-55e0-434c-9fa2-08739b8db2da@163.123.143.13:4433?encryption=none&flow=xtls-rprx-vision&fp=&pbk=4s4HdwW-daIUX0AqsgwA8TmsGh4FT3bonTWpqxAM2mI&security=reality&sid=92f3107a5c8efe87&sni=media2d0d06a9.luivert.ir&type=tcp
-vless://3e6b0c61-7163-49ab-afc5-f00ed5c575b9@sos.v4.rnpteam.com:443?pcs=406afa54bb41eaf6c89ef67f24da3d89fe20fcd46858210899b4a0df471deed5&path=%2F&security=tls&encryption=none&insecure=0&host=force4-xn.lorqina.ir&type=ws&allowInsecure=0&sni=force4-xn.lorqina.ir
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.188.223:22223?encryption=none&security=none&type=tcp
-vless://a6a0d06a-f21d-44f3-b4c0-bca31c1befb5@arvwg.parhamm1.ir:27835?path=%2F%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=arvwg.parhamm1.ir&fp=chrome&type=ws&allowInsecure=0&sni=arvwg.parhamm1.ir
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.188.223:22222?encryption=none&security=none&type=tcp
-ss://YWVzLTI1Ni1nY206bVV2NllsY21wUlRCVVVZelpvNE1yTklQcU02czJvUFc=@on5.boxto1ms.com:45442
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.188.223:22224?encryption=none&security=none&type=tcp
-ss://YWVzLTI1Ni1nY206bVV2NllsY21wUlRCVVVZelpvNE1yTklQcU02czJvUFc=@limited.shop:50548
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.110.53.234:19999
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.31.150:5555
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555
@@ -144,4 +144,3 @@ vless://c77f2931-db22-4823-b9f8-492b2d8b622c@cdn.id.supercell.com:443?path=%2Ff2
 vless://90e2a611-00c9-48b5-b101-7e0fc7a77438@joyfuller-altruists.quick-cdn.net:443?path=%2Fws&security=tls&encryption=none&insecure=0&host=joyfuller-altruists.quick-cdn.net&fp=chrome&type=ws&allowInsecure=0&sni=joyfuller-altruists.quick-cdn.net
 vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjEzNC4xOTUuMTk2LjIxMSIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBGYXJhelYycmF5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.177.109.37:19999
