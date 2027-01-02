@@ -1,3 +1,4 @@
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.194:19999
 vmess://eyJhZGQiOiIzNy4yMDIuMjMwLjEzMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiYmF0Y2giOiIiLCJlY2hDb25maWdMaXN0IjoiIiwiZWNoU2VydmVyS2V5cyI6IiIsImZha2Vob3N0X2RvbWFpbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiYmZiMmIzNjUtODhiMy00MWI3LTg1NjQtNDJhNjQ3Mzk2YTFlIiwiaW50ZXJ2YWwiOiIiLCJsZW5ndGgiOiIiLCJtdXgiOiIiLCJtdXhDb25jdXJyZW5jeSI6IiIsIm5ldCI6IndzIiwicGFja2V0cyI6IiIsInBhdGgiOiIvIiwicG9ydCI6IjIwOTIiLCJwcyI6Ilvwn4eu8J+Ht110Lm1lL0NvbmZpZ3NIdWIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIiwieGh0dHBfZXh0cmEiOiIifQ==
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiN1ZrTXJvSmVLelhwWGxiaXp0MldaOGVrM05uTmRGTw==@87.107.127.123:11642
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@208.110.71.35:19999
@@ -47,7 +48,6 @@ vmess://eyJhZGQiOiAibWVsbGkuamV0cGluZ25ldC5jb20iLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIi
 vless://27a626c4-06ad-453b-8bdb-fb93ab233976@tqaukyosh.fastshot.net:2096?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=tqaukyosh.fastshot.net
 vless://28390d28-39eb-41e6-aaf3-a6dba6c8ec1c@tsatryosh.fastshot.net:8443?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=tsatryosh.fastshot.net
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.189:19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.69.231:19999
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.31.150:5555
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555
